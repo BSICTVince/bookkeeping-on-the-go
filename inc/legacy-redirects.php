@@ -79,6 +79,29 @@ function bootg_legacy_redirect_map() {
 	return apply_filters( 'bootg_legacy_redirect_map', $map );
 }
 
+/**
+ * Pattern redirects for the previous site's retired content (regex on the lower-cased path, no slashes at the ends).
+ * Only runs on a 404, so a real page or post always wins. Filterable via `bootg_legacy_redirect_patterns`.
+ */
+function bootg_legacy_redirect_patterns() {
+	return apply_filters( 'bootg_legacy_redirect_patterns', array(
+		'#^(covid-19-)?business-update-#'        => '/blog/',   // Old business updates, e.g. business-update-9-october-2024.
+		'#^(covid-19-)?weekly-digest#'           => '/blog/',   // Old weekly digests.
+		'#^weekly-digests/.+#'                   => '/blog/',
+		'#^covid-19-resources/.+#'               => '/blog/',
+		'#^[a-z0-9-]+-type/news$#'               => '/blog/',   // Old news type archives.
+		'#^business-guides/.+#'                  => '/guides/', // Old individual business guides.
+		'#^myob-resources/.+#'                   => '/partners/myob/',
+		'#^quickbooks-resources/.+#'             => '/partners/quickbooks-online/',
+		'#^resources/get-started-with-xero$#'    => '/partners/xero/',
+		'#^resources/loan-calculator$#'          => '/resources/',
+		'#^cloud-bookkeeping-setup-and-support$#' => '/services/payroll-cloud-setup/',
+		'#^payroll-specialists-in-perth-and-surrounding-areas$#' => '/payroll-specialists-perth/',
+		'#^your-trusted-bookkeeper-in-perth-for-reporting-to-public-trustees$#' => '/public-trustee-reporting/',
+		'#^locations$#'                          => '/contact/',
+	) );
+}
+
 add_action( 'template_redirect', function () {
 	if ( ! is_404() ) {
 		return;
@@ -99,5 +122,13 @@ add_action( 'template_redirect', function () {
 	if ( isset( $map[ $path ] ) ) {
 		wp_safe_redirect( home_url( $map[ $path ] ), 301, 'Bookkeeping On The Go' );
 		exit;
+	}
+
+	// Old content families that no longer exist one by one. Each pattern sends the whole family to its closest hub.
+	foreach ( bootg_legacy_redirect_patterns() as $pattern => $target ) {
+		if ( preg_match( $pattern, $path ) ) {
+			wp_safe_redirect( home_url( $target ), 301, 'Bookkeeping On The Go' );
+			exit;
+		}
 	}
 }, 1 );

@@ -35,5 +35,10 @@
 	"cin7-partner": {
 		"label": "Cin7 Partner",
 		"file": "assets/images/partners/cin7-partner.png"
+	},
+	"icb-member": {
+		"label": "Member of the Institute of Certified Bookkeepers (MICB 357515)",
+		"file": "assets/images/partners/icb-member.jpg",
+		"class": "partner-logo--tall"
 	}
 }
