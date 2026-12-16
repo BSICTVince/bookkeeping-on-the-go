@@ -38,6 +38,10 @@ function bootg_render_newsletter_form() {
 	if ( isset( $_GET['bootg_form'] ) && (int) $_GET['bootg_form'] === $form_id ) {
 		if ( 'success' === ( $_GET['status'] ?? '' ) ) {
 			$status = '<p class="text-sm mt-3" style="color:#6EE7B7" role="status">' . esc_html( $settings['success_message'] ) . '</p>';
+			// Same hook the standard form renderer fires, so analytics (form_submit_success) covers this form too.
+			ob_start();
+			do_action( 'weavit_form_success_rendered', $form_id, get_the_title( $form_id ) );
+			$status .= ob_get_clean();
 		} elseif ( 'error' === ( $_GET['status'] ?? '' ) ) {
 			$status = '<p class="text-sm mt-3" style="color:#FCA5A5" role="alert">Please enter a valid email address.</p>';
 		}
@@ -45,7 +49,7 @@ function bootg_render_newsletter_form() {
 
 	ob_start();
 	?>
-	<form action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" class="flex flex-col gap-2.5">
+	<form action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" class="bootg-form flex flex-col gap-2.5" data-form-id="<?php echo esc_attr( $form_id ); ?>" data-form-name="<?php echo esc_attr( get_the_title( $form_id ) ); ?>">
 		<?php wp_nonce_field( 'bootg_form_submit_' . $form_id ); ?>
 		<input type="hidden" name="action" value="bootg_form_submit">
 		<input type="hidden" name="bootg_form_id" value="<?php echo esc_attr( $form_id ); ?>">
