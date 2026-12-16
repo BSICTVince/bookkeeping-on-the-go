@@ -19,7 +19,7 @@ function bootg_nav_defaults() {
 		'transparent_pages'      => array(),
 		'logo_height'            => 64,
 		'text_color'             => '#ffffff',
-		'text_hover_color'       => '#643486',
+		'text_hover_color'       => '#611972',
 	);
 }
 
@@ -38,7 +38,7 @@ function bootg_sanitize_nav_settings( $input ) {
 	$height                          = absint( $input['logo_height'] ?? 64 );
 	$output['logo_height']           = min( 200, max( 1, $height ?: 64 ) );
 	$output['text_color']            = sanitize_hex_color( $input['text_color'] ?? '' ) ?: '#ffffff';
-	$output['text_hover_color']      = sanitize_hex_color( $input['text_hover_color'] ?? '' ) ?: '#643486';
+	$output['text_hover_color']      = sanitize_hex_color( $input['text_hover_color'] ?? '' ) ?: '#611972';
 	return $output;
 }
 
@@ -117,7 +117,7 @@ function bootg_render_nav_settings_tab() {
 		.bootg-logo-slider-row{display:flex;align-items:center;gap:16px;max-width:520px}
 		.bootg-logo-slider-row input[type=range]{flex:1}
 		.bootg-logo-readout{min-width:64px;text-align:center;font-weight:600;font-size:14px;background:#f0f0f1;border-radius:6px;padding:6px 10px}
-		.bootg-logo-preview{margin-top:18px;padding:24px;background:#2A1638;border-radius:8px;display:flex;align-items:center;justify-content:center}
+		.bootg-logo-preview{margin-top:18px;padding:24px;background:#33104D;border-radius:8px;display:flex;align-items:center;justify-content:center}
 		.bootg-logo-preview img{width:auto;display:block;transition:height .1s ease}
 	</style>
 
@@ -156,7 +156,7 @@ function bootg_render_nav_settings_tab() {
 				</tr>
 				<tr>
 					<th style="width:160px;padding-left:0;"><label for="bootg_text_hover_color">Hover color</label></th>
-					<td><input type="text" id="bootg_text_hover_color" name="<?php echo esc_attr( BOOTG_NAV_OPTION ); ?>[text_hover_color]" value="<?php echo esc_attr( $settings['text_hover_color'] ); ?>" class="bootg-color-picker" data-default-color="#643486"></td>
+					<td><input type="text" id="bootg_text_hover_color" name="<?php echo esc_attr( BOOTG_NAV_OPTION ); ?>[text_hover_color]" value="<?php echo esc_attr( $settings['text_hover_color'] ); ?>" class="bootg-color-picker" data-default-color="#611972"></td>
 				</tr>
 			</table>
 		</div>

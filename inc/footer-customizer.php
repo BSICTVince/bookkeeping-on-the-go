@@ -170,7 +170,7 @@ add_action( 'customize_register', function ( $wp_customize ) {
 	) );
 
 	$wp_customize->add_setting( 'bootg_footer_background', array(
-		'default'           => '#2A1638',
+		'default'           => '#33104D',
 		'sanitize_callback' => 'sanitize_hex_color',
 	) );
 	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bootg_footer_background', array(
@@ -214,7 +214,7 @@ function bootg_footer_container_class() {
 }
 
 function bootg_footer_style_attr() {
-	$bg      = get_theme_mod( 'bootg_footer_background', '#2A1638' );
+	$bg      = get_theme_mod( 'bootg_footer_background', '#33104D' );
 	$padding = sprintf( '%dpx 0 %dpx', (int) get_theme_mod( 'bootg_footer_padding_top', 64 ), (int) get_theme_mod( 'bootg_footer_padding_bottom', 32 ) );
 	return 'background-color:' . esc_attr( $bg ) . ';padding:' . esc_attr( $padding ) . ';';
 }

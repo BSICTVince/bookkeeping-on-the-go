@@ -5,12 +5,12 @@
     "appearanceTools": true,
     "color": {
       "palette": [
-        { "slug": "navy", "name": "Navy", "color": "#3B2350" },
-        { "slug": "navy-deep", "name": "Navy Deep", "color": "#2A1638" },
-        { "slug": "action", "name": "Action Purple", "color": "#643486" },
-        { "slug": "action-dark", "name": "Action Purple Dark", "color": "#4A2364" },
-        { "slug": "charcoal", "name": "Charcoal", "color": "#453E4C" },
-        { "slug": "mist", "name": "Mist", "color": "#F7F3FA" },
+        { "slug": "navy", "name": "Navy", "color": "#4B196F" },
+        { "slug": "navy-deep", "name": "Navy Deep", "color": "#33104D" },
+        { "slug": "action", "name": "Action Purple", "color": "#611972" },
+        { "slug": "action-dark", "name": "Action Purple Dark", "color": "#4B196F" },
+        { "slug": "charcoal", "name": "Charcoal", "color": "#3A3B3D" },
+        { "slug": "mist", "name": "Mist", "color": "#F4EEF8" },
         { "slug": "white", "name": "White", "color": "#FFFFFF" }
       ]
     },
@@ -41,7 +41,7 @@
   "styles": {
     "color": {
       "background": "#FFFFFF",
-      "text": "#453E4C"
+      "text": "#3A3B3D"
     },
     "typography": {
       "fontFamily": "var(--wp--preset--font-family--body)"

@@ -182,6 +182,11 @@ function bootg_render_blog_archive() {
 					$delay = $i % 3 === 1 ? ' reveal-d1' : ( $i % 3 === 2 ? ' reveal-d2' : '' );
 					?>
 					<article class="bg-mist rounded-xl border border-slate-200 p-7 flex flex-col service-block reveal<?php echo esc_attr( $delay ); ?>">
+						<?php if ( has_post_thumbnail( $post ) ) : ?>
+							<a href="<?php echo esc_url( get_permalink( $post ) ); ?>" class="blog-card-thumb" tabindex="-1" aria-hidden="true" style="display:block;margin:-1.75rem -1.75rem 1.25rem;overflow:hidden;border-radius:.75rem .75rem 0 0;">
+								<?php echo get_the_post_thumbnail( $post, 'medium_large', array( 'alt' => '', 'loading' => 'lazy', 'style' => 'display:block;width:100%;aspect-ratio:16/9;object-fit:cover;' ) ); // phpcs:ignore ?>
+							</a>
+						<?php endif; ?>
 						<div class="flex items-center gap-3 mb-4">
 							<?php if ( bootg_post_category_label( $post ) ) : ?>
 								<span class="bg-action/10 text-action text-xs font-bold tracking-wide uppercase rounded-full px-3 py-1"><?php echo esc_html( bootg_post_category_label( $post ) ); ?></span>

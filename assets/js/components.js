@@ -22,12 +22,12 @@
 	var Button               = wp.components.Button;
 
 	var WEAVIT_COLORS = [
-		{ name: 'Navy', color: '#3B2350' },
-		{ name: 'Navy Deep', color: '#2A1638' },
-		{ name: 'Action', color: '#643486' },
-		{ name: 'Action Dark', color: '#4A2364' },
-		{ name: 'Charcoal', color: '#453E4C' },
-		{ name: 'Mist', color: '#F7F3FA' },
+		{ name: 'Navy', color: '#4B196F' },
+		{ name: 'Navy Deep', color: '#33104D' },
+		{ name: 'Action', color: '#611972' },
+		{ name: 'Action Dark', color: '#4B196F' },
+		{ name: 'Charcoal', color: '#3A3B3D' },
+		{ name: 'Mist', color: '#F4EEF8' },
 		{ name: 'White', color: '#FFFFFF' },
 	];
 
@@ -140,7 +140,7 @@
 				el( 'div', blockProps,
 					a.desktopImageUrl
 						? el( 'img', { src: a.desktopImageUrl, className: 'w-full h-auto rounded-xl object-cover' } )
-						: el( 'div', { style: { background: '#F7F3FA', padding: '40px', textAlign: 'center', borderRadius: '12px', color: '#453E4C' } }, 'Select a desktop image in the sidebar →' ),
+						: el( 'div', { style: { background: '#F4EEF8', padding: '40px', textAlign: 'center', borderRadius: '12px', color: '#3A3B3D' } }, 'Select a desktop image in the sidebar →' ),
 					el( 'div', {},
 						el( RichText, { tagName: 'h2', className: 'text-3xl font-extrabold text-navy mb-4', value: a.title, onChange: function ( v ) { setAttributes( { title: v } ); }, placeholder: 'Hero title…' } ),
 						el( RichText, { tagName: 'p', className: 'text-slate-600 mb-6', value: a.description, onChange: function ( v ) { setAttributes( { description: v } ); }, placeholder: 'Hero description…' } ),

@@ -19,7 +19,7 @@ function bootg_render_about_page() {
 
 	ob_start();
 	?>
-	<section class="relative overflow-hidden bg-navydeep text-white" data-testid="page-hero" style="background-image:linear-gradient(rgba(42,22,56,.92),rgba(42,22,56,.82)),url('<?php echo esc_url( get_theme_file_uri( 'assets/images/services/perth-bookkeeping-bas.jpg' ) ); ?>');background-size:cover;background-position:center">
+	<section class="relative overflow-hidden bg-navydeep text-white" data-testid="page-hero" style="background-image:linear-gradient(rgba(51,16,77,.92),rgba(51,16,77,.82)),url('<?php echo esc_url( get_theme_file_uri( 'assets/images/services/perth-bookkeeping-bas.jpg' ) ); ?>');background-size:cover;background-position:center">
 		<div class="hero-blob w-[420px] h-[420px] bg-action/20 -top-32 -right-24"></div>
 		<div class="hero-blob w-[280px] h-[280px] bg-white/5 bottom-0 -left-20"></div>
 		<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">

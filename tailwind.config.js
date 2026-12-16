@@ -9,12 +9,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        navy: '#3B2350',
-        navydeep: '#2A1638',
-        action: '#643486',
-        actiondark: '#4A2364',
-        charcoal: '#453E4C',
-        mist: '#F7F3FA',
+        navy: '#4B196F',
+        navydeep: '#33104D',
+        action: '#611972',
+        actiondark: '#4B196F',
+        charcoal: '#3A3B3D',
+        mist: '#F4EEF8',
         ink: '#1d1a20',
       },
       fontFamily: {

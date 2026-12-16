@@ -97,7 +97,7 @@ function bootg_home_default_sections() {
 					<figure class="hero-frame">
 						<img src="' . esc_url( get_theme_file_uri( 'assets/images/hero-laptop.webp' ) ) . '" alt="Bookkeeping On The Go dashboard on a laptop — BAS and bookkeeping services">
 					</figure>
-					<div class="bg-white rounded-xl border p-6 relative mt-6 lg:mt-0 lg:absolute lg:-bottom-10 lg:-left-12 lg:max-w-[19rem] z-10" style="box-shadow:0 30px 60px -25px rgba(42,22,56,.35);border-color:#EAE1F1">
+					<div class="bg-white rounded-xl border p-6 relative mt-6 lg:mt-0 lg:absolute lg:-bottom-10 lg:-left-12 lg:max-w-[19rem] z-10" style="box-shadow:0 30px 60px -25px rgba(51,16,77,.35);border-color:#EAE1F1">
 						<div class="absolute -top-3 left-6 bg-action text-white text-[11px] font-bold tracking-widest uppercase rounded-full px-3 py-1">Free Setup Review</div>
 						<h3 class="text-lg font-bold text-navy mb-1.5 mt-1">Ready to Switch to Cloud Bookkeeping?</h3>
 						<p class="text-sm leading-relaxed mb-5 text-ink">Let our certified team configure the perfect software stack for your business workflow.</p>
@@ -226,7 +226,7 @@ function bootg_home_default_sections() {
 
 		// Section 9 — Final CTA
 		'
-<section class="relative overflow-hidden py-20 lg:py-28 bg-navydeep text-white" data-testid="home-cta-band" style="background-image:linear-gradient(rgba(42,22,56,.88),rgba(42,22,56,.88)),url(\'' . esc_url( get_theme_file_uri( 'assets/images/services/perth-bookkeeping-bas.jpg' ) ) . '\');background-size:cover;background-position:center">
+<section class="relative overflow-hidden py-20 lg:py-28 bg-navydeep text-white" data-testid="home-cta-band" style="background-image:linear-gradient(rgba(51,16,77,.88),rgba(51,16,77,.88)),url(\'' . esc_url( get_theme_file_uri( 'assets/images/services/perth-bookkeeping-bas.jpg' ) ) . '\');background-size:cover;background-position:center">
 	<div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
 		<p class="chapter-tag chapter-light"><span class="chapter-num">06</span><span class="chapter-label">Your Next Chapter</span></p>
 		<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.1] mb-5">Your next chapter starts with <span class="text-action">sorted books.</span></h2>

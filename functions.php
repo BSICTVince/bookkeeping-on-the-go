@@ -124,8 +124,8 @@ add_action( 'wp_enqueue_scripts', function () {
 		null
 	);
 
-	wp_enqueue_style( 'bootg-tailwind', BOOTG_URI . '/assets/css/tailwind-built.css', array(), BOOTG_VERSION );
-	wp_enqueue_style( 'bootg-site', BOOTG_URI . '/assets/css/site.css', array( 'bootg-tailwind' ), BOOTG_VERSION );
+	wp_enqueue_style( 'bootg-tailwind', BOOTG_URI . '/assets/css/tailwind-built.css', array(), BOOTG_VERSION . '.' . (int) @filemtime( get_template_directory() . '/assets/css/tailwind-built.css' ) );
+	wp_enqueue_style( 'bootg-site', BOOTG_URI . '/assets/css/site.css', array( 'bootg-tailwind' ), BOOTG_VERSION . '.' . (int) @filemtime( get_template_directory() . '/assets/css/site.css' ) );
 
 	wp_enqueue_script( 'bootg-site', BOOTG_URI . '/assets/js/site.js', array(), BOOTG_VERSION, true );
 } );
