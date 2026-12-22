@@ -11,11 +11,20 @@
 	},
 	{
 		"title": "Ellie",
-		"summary": "Ellie has over five years of bookkeeping experience and holds a Bachelor of Business (Accounting major) along with a Certificate IV in Accounting and Bookkeeping. She is a Registered BAS Agent, further strengthening her ability to support our clients with expert compliance and bookkeeping services.\n\nSince joining Bookkeeping On The Go in 2023, Ellie has worked across almost every aspect of client bookkeeping — including coding, payroll, reconciliations, BAS preparation, and annual lodgements.\n\nPassionate about numbers, Ellie has a sharp eye for detail and loves making everything balance. She prides herself on delivering accurate, thoroughly reviewed work, giving clients the confidence that their books are always in safe hands.\n\nOutside of work, Ellie enjoys gaming and reading, where she loves immersing herself in different worlds. Most of all, she treasures spending time with her family and is especially excited to welcome her twin daughters arriving in October.",
+		"summary": "Ellie has over six years of bookkeeping experience and holds a Bachelor of Business (Accounting major) along with a Certificate IV in Accounting and Bookkeeping. She is a Registered BAS Agent, further strengthening her ability to support our clients with expert compliance and bookkeeping services.\n\nSince joining Bookkeeping On The Go in 2023, Ellie has worked across almost every aspect of client bookkeeping — including coding, payroll, reconciliations, BAS preparation, and annual lodgements.\n\nPassionate about numbers, Ellie has a sharp eye for detail and loves making everything balance. She prides herself on delivering accurate, thoroughly reviewed work, giving clients the confidence that their books are always in safe hands.\n\nOutside of work, Ellie enjoys gaming and reading, where she loves immersing herself in different worlds. Most of all, she treasures spending time with her family and especially her twin daughters.",
 		"image": "assets/images/team/ellie.jpg",
 		"meta": {
 			"role": "Senior Bookkeeper & BAS Agent",
 			"certifications": "Xero Certified Adviser\nXero Payroll Certified\nMYOB Business Payroll Certified\nMYOB Business Certification\nMYOB Practice Certification"
+		}
+	},
+	{
+		"title": "Chau",
+		"summary": "Chau joined Bookkeeping On The Go in October 2026, bringing a bookkeeping career that started back in 2010. Over the years she has worked across bookkeeping practices, hospitality and building supplies, and every industry has taught her something new.\n\nWhat Chau loves most about bookkeeping is the challenge. Whether it's working out an unusual transaction, keeping up with ATO changes or getting a tricky reconciliation to balance, she enjoys rolling up her sleeves and solving the problem. For her, a day where everything adds up is a good day.\n\nShe has experience in preparing BAS and IAS and processing payroll and super. Chau is experienced in day-to-day coding, responding professionally to clients and managing clients' email systems.\n\nClients find her approachable and easy to talk to, and her good sense of humour makes working through the numbers a little more enjoyable. When Chau isn't working, she enjoys spending quality time with her family.",
+		"image": "assets/images/team/chau.jpg",
+		"meta": {
+			"role": "Bookkeeper",
+			"certifications": "Bachelor of Commerce (Accounting), Curtin University\nCertificate IV in Accounting and Bookkeeping\nDiploma of Commerce, Curtin College\nDext Certified Expert\nXero"
 		}
 	}
 ]

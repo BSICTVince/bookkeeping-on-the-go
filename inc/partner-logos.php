@@ -24,7 +24,7 @@ function bootg_partner_logo_defs() {
 
 /** The keys shown in the homepage marquee — a fixed subset, matching the original site's homepage (not every certification, just this row). */
 function bootg_homepage_marquee_logo_keys() {
-	return array( 'xero-gold-partner', 'quickbooks-proadvisor', 'myob-diamond-partner', 'myob-certified-consultant', 'dext-partner', 'hubdoc-partner', 'cin7-partner', 'tpb-bas-agent' );
+	return array( 'xero-gold-partner', 'quickbooks-proadvisor', 'myob-diamond-partner', 'myob-certified-consultant', 'dext-partner', 'hubdoc-partner', 'cin7-partner', 'tpb-bas-agent', 'icb-member' );
 }
 
 /** Local (sideloaded) URL for a partner logo if we have one, else the original external URL — always resolves to a working image. */

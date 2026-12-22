@@ -88,6 +88,7 @@ require_once BOOTG_DIR . '/inc/forms/forms-migrate.php';
 require_once BOOTG_DIR . '/inc/error-search-templates.php';
 require_once BOOTG_DIR . '/inc/updates.php';
 require_once BOOTG_DIR . '/inc/nav-settings.php';
+require_once BOOTG_DIR . '/inc/gsap.php';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'weavit-engine' );
